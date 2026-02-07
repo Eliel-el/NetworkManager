@@ -1,0 +1,69 @@
+2025-12-29 00:36:13,851 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 05:44:23,080 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 05:47:53,258 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 05:59:24,906 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 06:06:29,431 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 06:15:40,556 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 06:26:38,406 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 06:34:10,331 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 06:46:44,305 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 06:49:32,759 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 06:58:59,950 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 07:09:01,081 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 07:17:31,310 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 07:30:04,320 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 07:53:46,184 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 08:07:38,944 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 08:29:55,895 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 08:34:53,433 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 08:44:49,674 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 08:55:52,446 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 08:56:26,533 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2025-12-29 08:56:26,581 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2025-12-29 08:56:26,624 - EventManager - INFO - Event: DEVICE_CONNECTED - ELIEL s'est connecté au réseau
+2025-12-29 09:14:54,346 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 09:15:26,309 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2025-12-29 09:15:26,359 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2025-12-29 09:15:26,405 - EventManager - INFO - Event: DEVICE_CONNECTED - ELIEL s'est connecté au réseau
+2025-12-29 09:30:52,031 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 09:31:23,155 - EventManager - INFO - Event: DEVICE_DISCONNECTED - ELIEL s'est déconnecté du réseau
+2025-12-29 09:31:23,180 - EventManager - INFO - Event: DEVICE_DISCONNECTED - Inconnu s'est déconnecté du réseau
+2025-12-29 09:31:23,201 - EventManager - INFO - Event: DEVICE_DISCONNECTED - Inconnu s'est déconnecté du réseau
+2025-12-29 09:31:23,258 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2025-12-29 09:31:23,311 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2025-12-29 09:31:23,359 - EventManager - INFO - Event: DEVICE_CONNECTED - ELIEL s'est connecté au réseau
+2025-12-29 09:38:52,789 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 09:39:24,917 - EventManager - INFO - Event: DEVICE_DISCONNECTED - ELIEL s'est déconnecté du réseau
+2025-12-29 09:39:24,940 - EventManager - INFO - Event: DEVICE_DISCONNECTED - Inconnu s'est déconnecté du réseau
+2025-12-29 09:39:24,962 - EventManager - INFO - Event: DEVICE_DISCONNECTED - Inconnu s'est déconnecté du réseau
+2025-12-29 09:39:25,022 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2025-12-29 09:39:25,059 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2025-12-29 09:39:25,108 - EventManager - INFO - Event: DEVICE_CONNECTED - ELIEL s'est connecté au réseau
+2025-12-29 09:46:55,109 - EventManager - DEBUG - Listener subscribed (total: 1)
+2025-12-29 09:47:26,457 - EventManager - INFO - Event: DEVICE_DISCONNECTED - ELIEL s'est déconnecté du réseau
+2025-12-29 09:47:26,475 - EventManager - INFO - Event: DEVICE_DISCONNECTED - Inconnu s'est déconnecté du réseau
+2025-12-29 09:47:26,493 - EventManager - INFO - Event: DEVICE_DISCONNECTED - Inconnu s'est déconnecté du réseau
+2025-12-29 09:47:26,542 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2025-12-29 09:47:26,580 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2025-12-29 09:47:26,631 - EventManager - INFO - Event: DEVICE_CONNECTED - ELIEL s'est connecté au réseau
+2025-12-29 10:40:04,305 - EventManager - INFO - Event: DEVICE_DISCONNECTED - ELIEL s'est déconnecté du réseau
+2025-12-29 10:40:04,325 - EventManager - INFO - Event: DEVICE_DISCONNECTED - Inconnu s'est déconnecté du réseau
+2025-12-29 10:40:04,342 - EventManager - INFO - Event: DEVICE_DISCONNECTED - Inconnu s'est déconnecté du réseau
+2025-12-29 10:40:04,399 - EventManager - ERROR - Error notifying listener: wrapped C/C++ object of type Toast has been deleted
+2025-12-29 10:40:04,399 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2025-12-29 10:40:04,426 - EventManager - ERROR - Error notifying listener: wrapped C/C++ object of type Toast has been deleted
+2025-12-29 10:40:04,426 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2025-12-29 10:40:04,460 - EventManager - ERROR - Error notifying listener: wrapped C/C++ object of type Toast has been deleted
+2025-12-29 10:40:04,460 - EventManager - INFO - Event: DEVICE_CONNECTED - ELIEL s'est connecté au réseau
+2025-12-29 10:40:32,247 - EventManager - INFO - Event: DEVICE_DISCONNECTED - ELIEL s'est déconnecté du réseau
+2025-12-29 10:40:32,270 - EventManager - INFO - Event: DEVICE_DISCONNECTED - Inconnu s'est déconnecté du réseau
+2025-12-29 10:40:32,292 - EventManager - INFO - Event: DEVICE_DISCONNECTED - Inconnu s'est déconnecté du réseau
+2026-01-06 12:52:37,698 - EventManager - DEBUG - Listener subscribed (total: 1)
+2026-01-06 12:56:04,457 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2026-01-06 12:58:36,212 - EventManager - INFO - Event: DEVICE_DISCONNECTED - Inconnu s'est déconnecté du réseau
+2026-01-06 12:58:36,227 - EventManager - ERROR - Error notifying listener: wrapped C/C++ object of type Toast has been deleted
+2026-01-06 12:58:36,227 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2026-01-15 14:22:57,419 - EventManager - DEBUG - Listener subscribed (total: 1)
+2026-01-15 14:23:02,543 - EventManager - INFO - Event: DEVICE_DISCONNECTED - Inconnu s'est déconnecté du réseau
+2026-01-15 14:25:39,513 - EventManager - INFO - Event: DEVICE_CONNECTED - Inconnu s'est connecté au réseau
+2026-01-15 14:28:51,240 - EventManager - INFO - Event: DEVICE_DISCONNECTED - Inconnu s'est déconnecté du réseau

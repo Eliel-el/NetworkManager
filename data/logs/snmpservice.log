@@ -1,0 +1,1104 @@
+2025-12-28 23:43:25,836 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-28 23:43:25,836 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-28 23:43:25,836 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-28 23:43:25,836 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-28 23:43:25,836 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-28 23:43:25,836 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-28 23:43:27,891 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-28 23:43:27,891 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-28 23:43:27,891 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-28 23:43:27,893 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-28 23:43:27,893 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-28 23:43:27,893 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-28 23:43:34,808 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-28 23:43:34,808 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-28 23:43:34,808 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-28 23:43:34,808 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-28 23:43:34,808 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-28 23:43:34,808 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-28 23:43:34,808 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-28 23:43:34,808 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-28 23:43:34,808 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-28 23:43:34,808 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-28 23:43:34,808 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-28 23:43:34,808 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-28 23:43:45,068 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-28 23:43:45,068 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-28 23:43:45,068 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-28 23:43:45,068 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-28 23:43:45,068 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-28 23:43:45,068 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-28 23:43:47,108 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-28 23:43:47,108 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-28 23:43:47,108 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-28 23:43:47,108 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-28 23:43:47,108 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-28 23:43:47,108 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-28 23:43:48,036 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-28 23:43:48,036 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-28 23:43:48,036 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-28 23:43:48,036 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-28 23:43:48,036 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-28 23:43:48,036 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-28 23:44:31,855 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,855 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,855 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,855 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,864 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,864 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,864 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,864 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,864 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,866 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,866 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,867 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-28 23:44:31,867 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,868 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,868 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,873 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-28 23:44:31,873 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-28 23:44:31,873 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-28 23:44:33,932 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-28 23:44:33,932 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-28 23:44:33,932 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-28 23:44:33,932 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-28 23:44:33,932 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-28 23:44:33,935 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-28 23:44:33,938 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-28 23:44:33,941 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-28 23:44:33,941 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-28 23:44:33,941 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-28 23:44:33,941 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-28 23:44:33,941 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 00:36:23,746 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 00:36:23,746 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 00:36:23,746 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 00:36:23,746 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 00:36:23,746 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 00:36:23,746 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 00:36:25,791 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 00:36:25,791 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 00:36:25,791 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 00:36:25,793 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 00:36:25,793 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 00:36:25,793 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 00:36:32,818 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 00:36:32,818 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 00:36:32,818 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 00:36:32,818 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 00:36:32,818 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 00:36:32,818 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 00:36:32,857 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 00:36:32,857 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 00:36:32,857 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 00:36:32,857 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 00:36:32,857 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 00:36:32,857 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 00:36:42,991 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 00:36:42,991 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 00:36:42,991 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 00:36:42,991 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 00:36:42,991 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 00:36:42,991 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 00:36:43,047 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 00:36:43,049 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 00:36:43,049 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 00:36:43,049 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 00:36:43,049 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 00:36:43,049 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 00:36:45,086 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 00:36:45,086 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 00:36:45,086 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 00:36:45,086 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 00:36:45,086 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 00:36:45,086 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 05:48:05,754 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:48:05,754 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:48:05,754 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:48:05,754 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:48:05,754 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:48:05,754 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 05:48:07,804 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:48:07,804 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:48:07,804 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:48:07,804 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:48:07,804 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:48:07,804 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 05:48:14,862 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:48:14,862 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:48:14,862 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:48:14,862 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:48:14,862 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:48:14,862 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:48:14,862 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:48:14,862 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:48:14,862 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:48:14,862 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:48:14,862 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 05:48:14,862 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 05:48:25,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:48:25,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:48:25,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:48:25,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:48:25,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:48:25,110 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 05:48:25,125 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:48:25,125 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:48:25,125 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:48:25,125 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:48:25,125 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:48:25,125 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 05:48:27,172 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:48:27,172 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:48:27,172 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:48:27,172 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:48:27,172 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:48:27,172 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 05:52:54,142 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,142 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,144 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 05:52:54,145 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 05:52:56,193 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:52:56,200 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:52:56,200 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:52:56,200 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:52:56,200 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:52:56,200 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 05:52:56,200 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:52:56,200 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:52:56,200 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:52:56,200 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:52:56,203 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:52:56,203 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 05:59:34,520 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:59:34,520 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:59:34,524 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:59:34,524 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:59:34,524 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:59:34,524 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 05:59:36,570 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:59:36,570 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:59:36,570 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:59:36,570 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:59:36,570 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:59:36,570 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 05:59:43,560 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:59:43,560 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:59:43,560 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:59:43,560 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:59:43,560 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:59:43,560 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 05:59:43,576 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:59:43,576 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:59:43,576 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:59:43,576 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:59:43,576 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:59:43,576 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 05:59:53,783 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:59:53,783 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:59:53,783 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:59:53,783 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:59:53,783 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:59:53,790 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 05:59:53,809 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:59:53,809 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:59:53,809 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:59:53,809 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:59:53,809 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:59:53,809 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 05:59:55,855 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 05:59:55,855 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 05:59:55,855 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 05:59:55,858 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 05:59:55,859 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 05:59:55,859 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:06:39,056 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:06:39,059 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:06:39,059 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:06:39,059 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:06:39,059 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:06:39,059 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:06:41,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:06:41,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:06:41,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:06:41,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:06:41,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:06:41,111 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:06:48,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:06:48,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:06:48,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:06:48,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:06:48,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:06:48,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:06:48,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:06:48,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:06:48,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:06:48,110 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:06:48,110 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:06:48,110 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 06:06:58,325 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:06:58,331 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:06:58,331 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:06:58,331 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:06:58,331 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:06:58,331 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 06:06:58,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:06:58,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:06:58,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:06:58,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:06:58,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:06:58,347 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:07:00,386 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:07:00,390 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:07:00,391 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:07:00,391 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:07:00,391 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:07:00,392 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:15:50,209 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:15:50,209 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:15:50,209 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:15:50,209 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:15:50,209 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:15:50,209 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:15:52,260 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:15:52,260 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:15:52,260 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:15:52,260 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:15:52,260 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:15:52,260 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:15:59,261 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:15:59,261 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:15:59,261 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:15:59,261 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:15:59,261 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:15:59,261 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:15:59,261 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:15:59,261 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:15:59,267 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:15:59,268 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:15:59,268 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 06:15:59,268 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:16:09,469 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:16:09,470 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:16:09,470 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:16:09,470 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:16:09,470 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:16:09,470 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 06:16:09,485 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:16:09,485 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:16:09,485 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:16:09,485 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:16:09,485 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:16:09,485 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:16:11,524 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:16:11,524 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:16:11,524 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:16:11,524 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:16:11,524 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:16:11,524 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:26:48,275 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:26:48,275 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:26:48,275 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:26:48,275 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:26:48,275 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:26:48,275 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:26:50,320 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:26:50,320 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:26:50,320 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:26:50,320 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:26:50,320 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:26:50,320 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:26:57,352 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:26:57,352 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:26:57,352 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:26:57,355 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:26:57,356 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:26:57,356 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:26:57,356 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:26:57,356 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:26:57,356 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:26:57,359 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:26:57,359 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:26:57,359 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 06:27:07,620 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:27:07,620 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:27:07,620 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:27:07,620 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:27:07,620 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:27:07,620 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:27:07,624 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:27:07,625 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:27:07,625 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:27:07,625 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:27:07,625 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:27:07,625 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 06:27:09,660 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:27:09,660 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:27:09,660 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:27:09,660 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:27:09,660 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:27:09,660 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:34:20,006 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:34:20,006 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:34:20,006 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:34:20,006 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:34:20,006 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:34:20,006 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:34:22,046 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:34:22,046 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:34:22,046 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:34:22,046 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:34:22,046 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:34:22,046 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:34:29,106 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:34:29,106 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:34:29,106 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:34:29,106 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:34:29,108 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:34:29,109 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:34:29,109 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:34:29,109 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:34:29,109 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:34:29,109 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:34:29,109 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:34:29,109 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 06:34:39,324 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:34:39,324 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:34:39,324 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:34:39,324 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:34:39,324 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:34:39,324 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:34:39,331 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:34:39,331 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:34:39,331 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:34:39,331 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:34:39,331 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 06:34:39,331 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:34:41,370 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:34:41,370 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:34:41,370 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:34:41,370 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:34:41,370 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:34:41,370 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:49:42,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:49:42,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:49:42,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:49:42,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:49:42,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:49:42,870 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:49:44,918 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:49:44,920 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:49:44,920 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:49:44,920 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:49:44,920 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:49:44,920 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:49:51,855 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:49:51,855 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:49:51,856 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:49:51,856 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:49:51,856 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:49:51,856 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 06:49:51,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:49:51,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:49:51,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:49:51,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:49:51,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:49:51,870 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:50:02,095 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:50:02,095 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:50:02,095 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:50:02,095 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:50:02,095 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:50:02,095 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 06:50:02,118 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:50:02,118 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:50:02,118 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:50:02,118 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:50:02,118 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:50:02,118 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:50:04,168 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:50:04,169 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:50:04,169 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:50:04,169 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:50:04,169 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:50:04,169 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:50:53,183 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,183 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,183 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,183 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,183 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,183 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:50:53,191 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,191 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,191 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,191 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,194 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,194 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 06:50:53,225 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,225 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,225 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,225 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,227 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:50:53,227 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:50:55,243 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:50:55,243 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:50:55,243 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:50:55,243 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:50:55,243 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:50:55,243 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:50:55,268 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:50:55,268 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:50:55,270 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:50:55,270 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:50:55,270 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:50:55,272 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:59:09,683 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:59:09,683 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:59:09,683 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:59:09,683 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:59:09,683 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:59:09,683 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:59:11,731 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:59:11,731 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:59:11,731 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:59:11,731 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:59:11,731 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:59:11,733 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 06:59:18,881 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:59:18,881 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:59:18,881 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:59:18,881 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:59:18,883 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:59:18,883 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:59:18,883 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:59:18,884 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:59:18,884 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:59:18,884 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:59:18,884 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 06:59:18,884 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:59:29,106 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:59:29,106 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:59:29,106 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:59:29,106 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:59:29,108 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:59:29,109 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:59:29,109 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:59:29,109 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:59:29,109 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:59:29,109 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:59:29,109 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 06:59:29,109 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 06:59:31,150 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 06:59:31,150 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 06:59:31,150 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 06:59:31,150 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 06:59:31,150 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 06:59:31,150 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 07:09:10,842 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:09:10,842 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:09:10,842 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:09:10,842 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:09:10,842 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:09:10,842 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 07:09:12,892 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:09:12,892 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:09:12,892 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:09:12,892 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:09:12,892 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:09:12,892 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 07:09:19,921 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:09:19,921 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:09:19,921 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:09:19,921 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:09:19,921 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:09:19,921 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:09:19,925 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:09:19,925 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:09:19,925 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:09:19,925 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:09:19,925 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 07:09:19,925 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 07:09:30,156 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:09:30,156 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:09:30,156 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:09:30,156 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:09:30,156 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:09:30,156 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:09:30,156 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:09:30,158 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:09:30,158 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:09:30,159 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:09:30,159 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 07:09:30,159 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 07:09:32,193 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:09:32,193 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:09:32,193 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:09:32,199 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:09:32,200 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:09:32,200 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 07:17:41,170 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:17:41,170 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:17:41,174 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:17:41,174 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:17:41,174 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:17:41,174 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 07:17:43,218 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:17:43,218 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:17:43,218 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:17:43,218 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:17:43,218 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:17:43,218 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 07:17:50,280 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:17:50,280 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:17:50,280 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:17:50,280 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:17:50,280 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:17:50,280 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 07:17:50,295 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:17:50,295 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:17:50,295 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:17:50,295 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:17:50,295 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:17:50,295 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 07:18:00,456 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:18:00,456 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:18:00,456 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:18:00,456 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:18:00,459 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:18:00,459 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 07:18:00,475 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:18:00,476 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:18:00,476 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:18:00,476 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:18:00,476 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:18:00,476 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 07:18:02,518 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:18:02,518 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:18:02,518 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:18:02,518 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:18:02,518 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:18:02,518 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 07:30:14,024 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:30:14,024 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:30:14,024 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:30:14,024 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:30:14,024 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:30:14,024 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 07:30:16,074 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:30:16,074 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:30:16,074 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:30:16,074 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:30:16,074 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:30:16,074 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 07:30:23,160 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:30:23,160 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:30:23,160 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:30:23,160 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:30:23,160 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:30:23,160 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:30:23,160 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:30:23,160 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:30:23,160 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:30:23,160 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:30:23,160 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 07:30:23,167 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 07:30:33,330 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:30:33,330 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:30:33,330 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:30:33,339 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:30:33,339 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:30:33,339 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 07:30:33,359 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:30:33,359 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:30:33,359 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:30:33,359 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:30:33,359 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:30:33,359 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 07:30:35,395 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:30:35,395 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:30:35,395 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:30:35,395 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:30:35,395 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:30:35,395 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 07:53:56,030 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:53:56,035 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:53:56,035 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:53:56,035 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:53:56,035 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:53:56,035 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 07:53:58,086 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:53:58,090 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:53:58,090 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:53:58,090 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:53:58,090 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:53:58,090 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 07:54:05,100 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:54:05,100 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:54:05,100 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:54:05,100 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:54:05,100 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:54:05,100 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:54:05,100 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:54:05,106 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:54:05,106 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:54:05,106 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:54:05,106 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 07:54:05,106 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 07:54:15,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:54:15,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:54:15,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:54:15,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:54:15,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:54:15,347 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 07:54:15,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:54:15,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:54:15,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:54:15,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:54:15,355 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:54:15,355 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 07:54:17,395 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 07:54:17,395 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 07:54:17,395 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 07:54:17,395 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 07:54:17,395 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 07:54:17,395 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 08:07:48,790 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:07:48,791 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:07:48,791 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:07:48,791 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:07:48,791 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:07:48,792 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 08:07:50,833 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:07:50,833 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:07:50,833 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:07:50,833 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:07:50,833 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:07:50,833 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 08:07:57,934 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:07:57,934 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:07:57,934 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:07:57,934 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:07:57,934 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:07:57,934 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:07:57,934 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:07:57,934 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:07:57,934 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:07:57,934 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:07:57,940 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 08:07:57,941 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 08:08:08,159 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:08:08,159 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:08:08,159 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:08:08,159 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:08:08,159 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:08:08,159 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 08:08:08,167 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:08:08,167 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:08:08,167 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:08:08,170 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:08:08,171 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:08:08,171 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 08:08:10,220 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:08:10,220 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:08:10,220 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:08:10,220 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:08:10,220 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:08:10,224 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 08:30:05,914 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:30:05,917 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:30:05,917 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:30:05,917 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:30:05,917 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:30:05,917 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 08:30:07,959 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:30:07,959 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:30:07,959 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:30:07,959 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:30:07,959 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:30:07,962 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 08:30:15,042 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:30:15,042 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:30:15,042 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:30:15,042 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:30:15,042 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:30:15,042 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:30:15,042 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:30:15,042 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:30:15,042 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:30:15,042 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:30:15,042 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 08:30:15,042 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 08:30:25,224 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:30:25,224 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:30:25,224 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:30:25,224 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:30:25,224 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:30:25,224 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 08:30:35,609 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:30:35,609 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:30:35,609 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:30:35,609 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:30:35,609 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:30:35,617 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 08:30:37,659 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:30:37,659 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:30:37,659 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:30:37,659 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:30:37,659 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:30:37,659 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 08:35:03,256 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:35:03,256 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:35:03,256 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:35:03,256 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:35:03,256 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:35:03,256 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 08:35:05,305 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:35:05,305 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:35:05,305 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:35:05,305 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:35:05,305 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:35:05,305 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 08:35:12,345 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:35:12,345 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:35:12,345 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:35:12,345 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:35:12,345 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:35:12,345 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:35:12,345 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:35:12,345 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:35:12,345 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:35:12,345 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:35:12,345 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 08:35:12,345 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 08:35:22,543 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:35:22,543 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:35:22,543 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:35:22,543 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:35:22,543 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:35:22,543 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 08:35:24,582 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:35:24,582 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:35:24,582 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:35:24,582 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:35:24,582 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:35:24,582 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 08:35:25,527 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:35:25,527 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:35:25,527 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:35:25,527 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:35:25,527 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:35:25,527 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 08:44:59,300 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:44:59,300 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:44:59,300 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:44:59,305 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:44:59,305 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:44:59,305 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 08:45:01,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:45:01,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:45:01,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:45:01,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:45:01,347 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:45:01,347 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 08:45:08,414 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:45:08,414 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:45:08,417 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:45:08,417 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:45:08,417 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:45:08,417 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 08:45:18,590 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:45:18,592 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:45:18,592 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:45:18,592 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:45:18,592 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:45:18,592 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 08:56:02,092 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:56:02,092 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:56:02,092 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:56:02,092 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:56:02,092 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:56:02,092 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 08:56:04,142 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:56:04,142 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:56:04,142 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:56:04,142 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:56:04,142 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:56:04,142 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 08:56:11,227 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:56:11,227 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:56:11,227 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:56:11,227 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:56:11,231 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:56:11,231 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:56:11,231 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:56:11,231 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:56:11,231 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:56:11,231 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 08:56:11,231 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:56:11,231 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 08:56:21,410 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:56:21,410 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:56:21,410 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:56:21,410 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:56:21,410 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:56:21,410 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 08:56:24,409 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:56:24,409 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:56:24,409 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:56:24,409 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:56:24,409 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:56:24,409 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 08:56:26,460 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 08:56:26,460 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 08:56:26,460 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 08:56:26,460 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 08:56:26,460 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 08:56:26,460 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 09:15:03,947 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:15:03,947 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:15:03,952 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:15:03,952 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:15:03,952 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:15:03,952 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 09:15:05,994 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:15:05,994 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:15:05,994 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:15:05,994 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:15:05,994 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:15:06,000 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 09:15:13,068 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:15:13,070 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:15:13,070 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:15:13,070 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:15:13,070 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:15:13,070 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:15:13,070 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:15:13,070 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:15:13,070 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:15:13,070 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:15:13,070 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 09:15:13,073 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 09:15:23,259 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:15:23,259 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:15:23,266 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:15:23,267 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:15:23,267 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:15:23,267 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 09:15:25,309 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:15:25,309 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:15:25,309 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:15:25,309 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:15:25,309 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:15:25,309 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 09:15:26,242 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:15:26,242 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:15:26,242 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:15:26,242 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:15:26,242 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:15:26,242 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 09:31:01,798 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:31:01,798 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:31:01,798 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:31:01,798 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:31:01,798 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:31:01,805 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 09:31:03,847 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:31:03,847 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:31:03,847 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:31:03,847 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:31:03,847 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:31:03,847 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 09:31:10,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:31:10,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:31:10,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:31:10,870 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:31:10,874 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:31:10,874 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:31:10,874 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:31:10,874 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:31:10,874 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:31:10,874 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:31:10,874 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 09:31:10,874 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 09:31:21,072 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:31:21,090 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:31:21,090 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:31:21,090 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:31:21,092 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:31:21,092 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:31:21,092 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 09:31:21,092 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:31:21,092 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:31:21,092 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:31:21,092 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:31:21,092 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 09:31:23,131 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:31:23,131 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:31:23,131 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:31:23,131 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:31:23,131 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:31:23,131 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 09:39:02,594 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:39:02,594 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:39:02,595 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:39:02,595 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:39:02,595 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:39:02,595 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 09:39:04,631 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:39:04,631 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:39:04,638 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:39:04,638 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:39:04,638 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:39:04,638 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 09:39:11,700 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:39:11,700 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:39:11,700 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:39:11,700 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:39:11,700 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:39:11,700 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:39:11,700 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:39:11,700 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:39:11,705 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:39:11,705 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:39:11,705 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 09:39:11,705 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 09:39:21,890 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:39:21,890 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:39:21,890 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:39:21,890 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:39:21,892 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:39:21,892 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 09:39:23,931 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:39:23,931 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:39:23,931 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:39:23,931 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:39:23,931 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:39:23,937 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 09:39:24,883 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:39:24,883 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:39:24,883 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:39:24,883 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:39:24,883 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:39:24,883 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 09:47:05,059 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:47:05,059 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:47:05,059 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:47:05,059 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:47:05,059 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:47:05,059 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 09:47:07,142 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:47:07,142 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:47:07,142 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:47:07,142 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:47:07,142 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:47:07,142 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 09:47:14,187 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:47:14,187 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:47:14,190 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:47:14,190 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:47:14,190 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:47:14,190 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:47:14,192 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:47:14,192 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:47:14,192 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:47:14,192 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:47:14,192 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 09:47:14,192 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 09:47:24,380 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:47:24,380 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:47:24,380 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:47:24,380 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:47:24,390 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:47:24,391 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 09:47:24,391 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:47:24,392 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:47:24,392 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:47:24,392 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:47:24,392 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:47:24,392 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 09:47:26,431 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 09:47:26,431 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 09:47:26,431 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 09:47:26,431 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 09:47:26,431 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 09:47:26,431 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 10:40:02,192 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,192 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,192 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,192 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,192 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,192 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2025-12-29 10:40:02,203 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,205 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,205 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,207 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,207 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.96 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,208 - SNMPService - DEBUG - No SNMP response from 192.168.45.96
+2025-12-29 10:40:02,208 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,210 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,210 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,210 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,210 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 10:40:02,210 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 10:40:04,270 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 10:40:04,270 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 10:40:04,270 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2025-12-29 10:40:04,270 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 10:40:04,270 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2025-12-29 10:40:04,273 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 10:40:04,273 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2025-12-29 10:40:04,274 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.223 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 10:40:04,274 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2025-12-29 10:40:04,274 - SNMPService - DEBUG - No SNMP response from 192.168.45.223
+2025-12-29 10:40:04,274 - SNMPService - DEBUG - Error getting SNMP value for 192.168.45.88 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2025-12-29 10:40:04,274 - SNMPService - DEBUG - No SNMP response from 192.168.45.88
+2026-01-06 12:55:51,814 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2026-01-06 12:55:51,814 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2026-01-06 12:55:51,814 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2026-01-06 12:55:51,814 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2026-01-06 12:55:51,814 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2026-01-06 12:55:51,814 - SNMPService - DEBUG - No SNMP response from 192.168.237.122
+2026-01-06 12:56:02,362 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2026-01-06 12:56:02,362 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2026-01-06 12:56:02,362 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2026-01-06 12:56:02,362 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2026-01-06 12:56:02,362 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2026-01-06 12:56:02,362 - SNMPService - DEBUG - No SNMP response from 192.168.237.122
+2026-01-06 12:56:04,403 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2026-01-06 12:56:04,403 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2026-01-06 12:56:04,403 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2026-01-06 12:56:04,403 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2026-01-06 12:56:04,410 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2026-01-06 12:56:04,410 - SNMPService - DEBUG - No SNMP response from 192.168.237.122
+2026-01-06 12:58:36,180 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2026-01-06 12:58:36,180 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2026-01-06 12:58:36,180 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2026-01-06 12:58:36,180 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2026-01-06 12:58:36,180 - SNMPService - DEBUG - Error getting SNMP value for 192.168.237.122 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2026-01-06 12:58:36,180 - SNMPService - DEBUG - No SNMP response from 192.168.237.122
+2026-01-15 14:25:28,903 - SNMPService - DEBUG - Error getting SNMP value for 192.168.218.43 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2026-01-15 14:25:28,903 - SNMPService - DEBUG - Error getting SNMP value for 192.168.218.43 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2026-01-15 14:25:28,903 - SNMPService - DEBUG - Error getting SNMP value for 192.168.218.43 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2026-01-15 14:25:28,903 - SNMPService - DEBUG - Error getting SNMP value for 192.168.218.43 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2026-01-15 14:25:28,903 - SNMPService - DEBUG - Error getting SNMP value for 192.168.218.43 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2026-01-15 14:25:28,903 - SNMPService - DEBUG - No SNMP response from 192.168.218.43
+2026-01-15 14:25:39,466 - SNMPService - DEBUG - Error getting SNMP value for 192.168.218.43 OID 1.3.6.1.2.1.1.5.0: name 'getCmd' is not defined
+2026-01-15 14:25:39,466 - SNMPService - DEBUG - Error getting SNMP value for 192.168.218.43 OID 1.3.6.1.2.1.1.1.0: name 'getCmd' is not defined
+2026-01-15 14:25:39,466 - SNMPService - DEBUG - Error getting SNMP value for 192.168.218.43 OID 1.3.6.1.2.1.1.6.0: name 'getCmd' is not defined
+2026-01-15 14:25:39,466 - SNMPService - DEBUG - Error getting SNMP value for 192.168.218.43 OID 1.3.6.1.2.1.1.4.0: name 'getCmd' is not defined
+2026-01-15 14:25:39,466 - SNMPService - DEBUG - Error getting SNMP value for 192.168.218.43 OID 1.3.6.1.2.1.1.2.0: name 'getCmd' is not defined
+2026-01-15 14:25:39,466 - SNMPService - DEBUG - No SNMP response from 192.168.218.43

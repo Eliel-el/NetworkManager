@@ -1,0 +1,2 @@
+2025-12-29 06:15:40,090 - NetworkUtils - DEBUG - Error getting network name on Windows: 'NoneType' object has no attribute 'split'
+2025-12-29 06:26:37,868 - NetworkUtils - DEBUG - Error getting network name on Windows: 'NoneType' object has no attribute 'split'

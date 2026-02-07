@@ -1,0 +1,109 @@
+2025-12-29 00:36:13,853 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 00:36:13,853 - DHCPListener - INFO - DHCP listener started
+2025-12-29 05:44:23,080 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 05:44:23,080 - DHCPListener - INFO - DHCP listener started
+2025-12-29 05:47:53,258 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 05:47:53,258 - DHCPListener - INFO - DHCP listener started
+2025-12-29 05:59:24,908 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 05:59:24,909 - DHCPListener - INFO - DHCP listener started
+2025-12-29 06:06:29,431 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 06:06:29,439 - DHCPListener - INFO - DHCP listener started
+2025-12-29 06:15:10,960 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for None
+2025-12-29 06:15:11,011 - DHCPListener - DEBUG - DHCP ACK to 1a:2c:c4:a3:c4:d9
+2025-12-29 06:15:40,559 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 06:15:40,559 - DHCPListener - INFO - DHCP listener started
+2025-12-29 06:26:38,409 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 06:26:38,409 - DHCPListener - INFO - DHCP listener started
+2025-12-29 06:34:10,340 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 06:34:10,342 - DHCPListener - INFO - DHCP listener started
+2025-12-29 06:45:10,042 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for None
+2025-12-29 06:45:10,143 - DHCPListener - DEBUG - DHCP ACK to 1a:2c:c4:a3:c4:d9
+2025-12-29 06:46:44,309 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 06:46:44,309 - DHCPListener - INFO - DHCP listener started
+2025-12-29 06:49:32,759 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 06:49:32,759 - DHCPListener - INFO - DHCP listener started
+2025-12-29 06:58:59,950 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 06:58:59,950 - DHCPListener - INFO - DHCP listener started
+2025-12-29 07:09:01,090 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 07:09:01,090 - DHCPListener - INFO - DHCP listener started
+2025-12-29 07:15:09,247 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for None
+2025-12-29 07:15:09,301 - DHCPListener - DEBUG - DHCP ACK to 1a:2c:c4:a3:c4:d9
+2025-12-29 07:17:31,310 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 07:17:31,310 - DHCPListener - INFO - DHCP listener started
+2025-12-29 07:23:00,659 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.45.223
+2025-12-29 07:23:01,138 - DHCPListener - DEBUG - DHCP ACK to 5a:55:60:c0:3c:32
+2025-12-29 07:23:24,233 - DHCPListener - DEBUG - DHCP DISCOVER from d6:78:b5:22:a3:90
+2025-12-29 07:30:04,320 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 07:30:04,320 - DHCPListener - INFO - DHCP listener started
+2025-12-29 07:52:59,993 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for None
+2025-12-29 07:53:00,042 - DHCPListener - DEBUG - DHCP ACK to 5a:55:60:c0:3c:32
+2025-12-29 07:53:46,192 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 07:53:46,192 - DHCPListener - INFO - DHCP listener started
+2025-12-29 08:07:38,949 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 08:07:38,949 - DHCPListener - INFO - DHCP listener started
+2025-12-29 08:18:16,096 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.45.223
+2025-12-29 08:18:16,205 - DHCPListener - DEBUG - DHCP ACK to 5a:55:60:c0:3c:32
+2025-12-29 08:18:18,648 - DHCPListener - DEBUG - DHCP REQUEST from d6:78:b5:22:a3:90 for 192.168.45.88
+2025-12-29 08:18:39,235 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.45.223
+2025-12-29 08:18:39,235 - DHCPListener - DEBUG - DHCP ACK to 5a:55:60:c0:3c:32
+2025-12-29 08:29:55,900 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 08:29:55,900 - DHCPListener - INFO - DHCP listener started
+2025-12-29 08:34:53,433 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 08:34:53,433 - DHCPListener - INFO - DHCP listener started
+2025-12-29 08:44:49,674 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 08:44:49,677 - DHCPListener - INFO - DHCP listener started
+2025-12-29 08:48:37,542 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for None
+2025-12-29 08:48:37,584 - DHCPListener - DEBUG - DHCP ACK to 5a:55:60:c0:3c:32
+2025-12-29 08:55:52,446 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 08:55:52,446 - DHCPListener - INFO - DHCP listener started
+2025-12-29 09:08:24,798 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.45.223
+2025-12-29 09:08:24,874 - DHCPListener - ERROR - Error processing DHCP packet: wrapped C/C++ object of type Toast has been deleted
+2025-12-29 09:08:27,160 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.45.223
+2025-12-29 09:08:29,282 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.45.223
+2025-12-29 09:08:32,980 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.45.223
+2025-12-29 09:11:02,621 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.45.223
+2025-12-29 09:11:02,654 - DHCPListener - DEBUG - DHCP ACK to 7a:4b:ab:0f:f5:10
+2025-12-29 09:11:02,676 - DHCPListener - ERROR - Error processing DHCP packet: wrapped C/C++ object of type Toast has been deleted
+2025-12-29 09:12:50,374 - DHCPListener - DEBUG - DHCP DISCOVER from d6:78:b5:22:a3:90
+2025-12-29 09:12:50,381 - DHCPListener - ERROR - Error processing DHCP packet: wrapped C/C++ object of type Toast has been deleted
+2025-12-29 09:14:54,346 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 09:14:54,346 - DHCPListener - INFO - DHCP listener started
+2025-12-29 09:30:52,031 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 09:30:52,031 - DHCPListener - INFO - DHCP listener started
+2025-12-29 09:38:52,790 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 09:38:52,790 - DHCPListener - INFO - DHCP listener started
+2025-12-29 09:41:01,996 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for None
+2025-12-29 09:41:02,018 - DHCPListener - ERROR - Error processing DHCP packet: wrapped C/C++ object of type Toast has been deleted
+2025-12-29 09:41:02,057 - DHCPListener - DEBUG - DHCP ACK to 7a:4b:ab:0f:f5:10
+2025-12-29 09:41:02,069 - DHCPListener - ERROR - Error processing DHCP packet: wrapped C/C++ object of type Toast has been deleted
+2025-12-29 09:43:08,225 - DHCPListener - DEBUG - DHCP REQUEST from d6:78:b5:22:a3:90 for 192.168.45.88
+2025-12-29 09:43:08,230 - DHCPListener - ERROR - Error processing DHCP packet: wrapped C/C++ object of type Toast has been deleted
+2025-12-29 09:46:55,110 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2025-12-29 09:46:55,110 - DHCPListener - INFO - DHCP listener started
+2025-12-29 10:01:09,121 - DHCPListener - DEBUG - DHCP DISCOVER from 88:10:8f:72:55:6e
+2025-12-29 10:01:09,144 - DHCPListener - ERROR - Error processing DHCP packet: wrapped C/C++ object of type Toast has been deleted
+2025-12-29 10:01:09,147 - DHCPListener - DEBUG - DHCP REQUEST from 88:10:8f:72:55:6e for 192.168.45.92
+2025-12-29 10:14:52,239 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.45.223
+2025-12-29 10:14:52,268 - DHCPListener - ERROR - Error processing DHCP packet: wrapped C/C++ object of type Toast has been deleted
+2025-12-29 10:14:52,282 - DHCPListener - DEBUG - DHCP ACK to c2:36:26:a9:25:33
+2025-12-29 10:14:52,336 - DHCPListener - ERROR - Error processing DHCP packet: wrapped C/C++ object of type Toast has been deleted
+2025-12-29 10:22:39,909 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.45.223
+2025-12-29 10:22:39,941 - DHCPListener - DEBUG - DHCP ACK to 76:f4:c2:7e:60:bd
+2025-12-29 10:22:39,982 - DHCPListener - ERROR - Error processing DHCP packet: wrapped C/C++ object of type Toast has been deleted
+2025-12-29 10:45:53,966 - DHCPListener - INFO - DHCP listener stopped
+2026-01-06 12:52:37,698 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2026-01-06 12:52:37,714 - DHCPListener - INFO - DHCP listener started
+2026-01-06 12:55:08,588 - DHCPListener - DEBUG - DHCP DISCOVER from 34:20:03:62:2b:fb
+2026-01-06 12:55:08,682 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.237.223
+2026-01-06 12:55:08,682 - DHCPListener - DEBUG - DHCP ACK to 56:94:78:ba:d7:4c
+2026-01-06 12:55:24,820 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.237.223
+2026-01-06 12:55:24,851 - DHCPListener - DEBUG - DHCP ACK to 56:94:78:ba:d7:4c
+2026-01-06 12:58:05,251 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.237.223
+2026-01-06 12:58:05,251 - DHCPListener - DEBUG - DHCP ACK to 56:94:78:ba:d7:4c
+2026-01-06 12:58:21,513 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.237.223
+2026-01-06 12:58:21,528 - DHCPListener - DEBUG - DHCP ACK to 56:94:78:ba:d7:4c
+2026-01-15 14:22:57,419 - DHCPListener - INFO - Starting DHCP packet sniffing...
+2026-01-15 14:22:57,419 - DHCPListener - INFO - DHCP listener started
+2026-01-15 14:24:56,700 - DHCPListener - DEBUG - DHCP DISCOVER from 34:20:03:62:2b:fb
+2026-01-15 14:24:56,779 - DHCPListener - DEBUG - DHCP REQUEST from 34:20:03:62:2b:fb for 192.168.218.223
+2026-01-15 14:24:56,779 - DHCPListener - DEBUG - DHCP ACK to 16:90:33:36:86:5d

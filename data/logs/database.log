@@ -1,0 +1,68 @@
+2025-12-29 00:31:26,118 - Database - INFO - Database tables created/verified
+2025-12-29 00:31:26,119 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 00:31:26,172 - Database - INFO - Migrated 5 devices from JSON to SQLite
+2025-12-29 00:33:11,171 - Database - INFO - Database tables created/verified
+2025-12-29 00:33:11,171 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 00:36:12,057 - Database - INFO - Database tables created/verified
+2025-12-29 00:36:12,057 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 05:44:20,029 - Database - INFO - Database tables created/verified
+2025-12-29 05:44:20,029 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 05:47:51,430 - Database - INFO - Database tables created/verified
+2025-12-29 05:47:51,430 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 05:59:23,170 - Database - INFO - Database tables created/verified
+2025-12-29 05:59:23,174 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 06:06:27,706 - Database - INFO - Database tables created/verified
+2025-12-29 06:06:27,709 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 06:06:49,425 - Database - INFO - Removed 0 inactive devices (older than 30 days)
+2025-12-29 06:06:56,681 - Database - INFO - All database data cleared successfully
+2025-12-29 06:15:38,142 - Database - INFO - Database tables created/verified
+2025-12-29 06:15:38,142 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 06:26:36,548 - Database - INFO - Database tables created/verified
+2025-12-29 06:26:36,555 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 06:34:08,531 - Database - INFO - Database tables created/verified
+2025-12-29 06:34:08,531 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 06:46:42,275 - Database - INFO - Database tables created/verified
+2025-12-29 06:46:42,275 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 06:49:30,642 - Database - INFO - Database tables created/verified
+2025-12-29 06:49:30,642 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 06:50:24,243 - Database - INFO - All database data cleared successfully
+2025-12-29 06:58:58,097 - Database - INFO - Database tables created/verified
+2025-12-29 06:58:58,099 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 07:08:59,342 - Database - INFO - Database tables created/verified
+2025-12-29 07:08:59,343 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 07:09:27,524 - Database - INFO - All database data cleared successfully
+2025-12-29 07:17:29,467 - Database - INFO - Database tables created/verified
+2025-12-29 07:17:29,467 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 07:18:04,318 - Database - INFO - All database data cleared successfully
+2025-12-29 07:30:02,359 - Database - INFO - Database tables created/verified
+2025-12-29 07:30:02,359 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 07:30:02,367 - Database - INFO - Migrated 0 devices from JSON to SQLite
+2025-12-29 07:53:43,931 - Database - INFO - Database tables created/verified
+2025-12-29 07:53:43,931 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 08:07:36,809 - Database - INFO - Database tables created/verified
+2025-12-29 08:07:36,809 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 08:29:53,970 - Database - INFO - Database tables created/verified
+2025-12-29 08:29:53,970 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 08:34:51,440 - Database - INFO - Database tables created/verified
+2025-12-29 08:34:51,442 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 08:44:47,492 - Database - INFO - Database tables created/verified
+2025-12-29 08:44:47,492 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 08:55:50,240 - Database - INFO - Database tables created/verified
+2025-12-29 08:55:50,241 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 09:12:25,517 - Database - INFO - All database data cleared successfully
+2025-12-29 09:14:52,205 - Database - INFO - Database tables created/verified
+2025-12-29 09:14:52,205 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 09:14:52,209 - Database - INFO - Migrated 0 devices from JSON to SQLite
+2025-12-29 09:30:49,881 - Database - INFO - Database tables created/verified
+2025-12-29 09:30:49,882 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 09:38:50,342 - Database - INFO - Database tables created/verified
+2025-12-29 09:38:50,342 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 09:46:43,274 - Database - INFO - Database tables created/verified
+2025-12-29 09:46:43,278 - Database - INFO - Database initialized at data/network_manager.db
+2025-12-29 10:41:05,092 - Database - INFO - All database data cleared successfully
+2025-12-29 10:45:53,966 - Database - INFO - Database connection closed
+2026-01-06 12:52:35,027 - Database - INFO - Database tables created/verified
+2026-01-06 12:52:35,043 - Database - INFO - Database initialized at data/network_manager.db
+2026-01-06 12:52:35,074 - Database - INFO - Migrated 0 devices from JSON to SQLite
+2026-01-15 14:22:53,748 - Database - INFO - Database tables created/verified
+2026-01-15 14:22:53,763 - Database - INFO - Database initialized at data/network_manager.db
